@@ -3,7 +3,7 @@
 calculator is designed to assist students, professionals, and anyone in need of advanced mathematical calculations. It offers wide range of features and functions to simplify complex calculations.
 
 ## Specification
-| Controls and Indication | Description |
+| Controls | Description |
  --- | ---
 | Display| Multi-line, high-resolution LCD |
 | Power Source| Solar panel with battery backup |
