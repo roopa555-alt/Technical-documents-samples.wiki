@@ -11,4 +11,4 @@ calculator is designed to assist students, professionals, and anyone in need of 
 | Key Layout| Ergonomic, easy-to-press buttons|
 | Memory| Multiple memory slots for storing calculations |
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/roopa555-alt/Technical-documents-samples/blob/main/pexels-beevee-1020478.jpg)
