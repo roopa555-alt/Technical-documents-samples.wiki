@@ -11,4 +11,4 @@ calculator is designed to assist students, professionals, and anyone in need of 
 | Key Layout| Ergonomic, easy-to-press buttons|
 | Memory| Multiple memory slots for storing calculations |
 
-
+![](pexels-beevee-1020478.jpg)
