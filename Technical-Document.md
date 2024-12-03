@@ -11,4 +11,5 @@ calculator is designed to assist students, professionals, and anyone in need of 
 | Key Layout| Ergonomic, easy-to-press buttons|
 | Memory| Multiple memory slots for storing calculations |
 
-![image](https://github.com/roopa555-alt/Technical-documents-samples/blob/main/pexels-beevee-1020478.jpg)
+[roopa.tankasali@gmail.com](mailto:roopa.tankasali@gmail.com)
+
