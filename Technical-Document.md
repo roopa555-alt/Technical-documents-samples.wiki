@@ -1,7 +1,7 @@
 # Calculator
 
 # Table of Contents
-1. [Introduction](#Introduction)
+1. [Introduction1](#Introduction)
 2. [Specification](#Specification)
 
 
