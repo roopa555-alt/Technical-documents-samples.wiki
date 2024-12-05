@@ -1,4 +1,10 @@
 # Calculator
+
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [Specification](#Specification)
+
+
 ## Introduction
 calculator is designed to assist students, professionals, and anyone in need of advanced mathematical calculations. It offers wide range of features and functions to simplify complex calculations.
 
