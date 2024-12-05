@@ -1,7 +1,7 @@
 # Calculator
 
 # Table of Contents
-1. [Introduction1](#Introduction)
+1. [Introduction](#Introduction)
 2. [Specification](#Specification)
 
 
@@ -18,4 +18,11 @@ calculator is designed to assist students, professionals, and anyone in need of 
 | Memory| Multiple memory slots for storing calculations |
 
 [roopa.tankasali@gmail.com](mailto:roopa.tankasali@gmail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 
